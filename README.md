@@ -1,25 +1,52 @@
-# 💫 About Me:
-Ingeniero de Datos Junior con una sólida base en Python y un enfoque en la evolución constante hacia la especialización en este lenguaje. Soy fluido en portugués y tengo un dominio intermedio del inglés, lo que me permite comunicarme eficazmente en equipos multiculturales. Además, mis habilidades en comunicación y liderazgo me facilitan la colaboración y la toma de decisiones en equipo, impulsando proyectos hacia el éxito. Estoy comprometido con el aprendizaje continuo y la excelencia en cada aspecto de mi carrera
+# Hi, I'm Jose Aroudo 👋
 
+**Data Engineer in training · Python, SQL & data pipelines** · Pereira, Colombia
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jos%C3%A9-aroudo-de-assis-pinedo-a532381a2/) 
+I build batch and streaming pipelines that turn raw files and event streams into tested, queryable data.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
+<sub>🇨🇴 Estudiante de último año de Ingeniería de Sistemas y Computación (UTP), enfocado en ingeniería de datos.<br/>🇧🇷 Construo pipelines de dados com Python e SQL. Español · Português · English.</sub>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=JoseAroudo&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=JoseAroudo&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAroudo&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge)](https://josearoudo.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/josearoudo/)
+[![CV](https://img.shields.io/badge/CV-PDF-475569?style=for-the-badge)](https://josearoudo.github.io/static/CV___Data_Engineer_general.pdf)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josearoudo25@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=JoseAroudo&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## About me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 🎓 Final-year Systems & Computer Engineering student at Universidad Tecnológica de Pereira (UTP).
+- 🏭 Data engineering & automation internship at ENEL Grids Colombia: a Python ETL from Excel into Oracle (SQL*Loader) that cut a manual process from 30 to 5 minutes, plus a data validation tool handed over to another team.
+- 🔭 Currently building: a medallion pipeline with a neural-network data-quality gate on FRED financial time series.
+- 🎯 Open to Data Engineer roles, remote or hybrid from Pereira.
 
----
-[![](https://visitcount.itsvg.in/api?id=JoseAroudo&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [Bank-Fraud-Lakehouse](https://github.com/JoseAroudo/Bank-Fraud-Lakehouse) | End-to-end fraud lakehouse: streams 6.36 M bank transactions through bronze/silver Delta tables into a dbt star schema, with quarantine for bad records, idempotent incremental loads, 45/45 dbt tests and a scored ML model. | Kafka · Spark · Delta Lake · dbt · PostgreSQL · Airflow 3 · Docker |
+| [JoseAroudo.github.io](https://github.com/JoseAroudo/JoseAroudo.github.io) | My portfolio, built as a small pipeline: extract → data contract → transform → load, in three languages and deployed with GitHub Actions. | Python · Jinja2 · GitHub Actions |
+| [Validador-de-archivos](https://github.com/JoseAroudo/Validador-de-archivos) | Validates delimited text files field by field with regex rules and writes a detailed error log. | Python · regex · logging |
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,postgres,docker,kafka,azure,dotnet,git,githubactions&perline=10" alt="Tech stack: Python, PostgreSQL, Docker, Kafka, Azure, .NET, Git, GitHub Actions" />
+</p>
+
+**Also:** Spark · Delta Lake · dbt · Airflow · pandas · Oracle SQL · SQL*Loader · scikit-learn · Streamlit · SonarQube · Power Automate
+
+## GitHub activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseAroudo/JoseAroudo/main/profile/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/JoseAroudo/JoseAroudo/main/profile/stats.svg" alt="GitHub stats" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseAroudo/JoseAroudo/main/profile/top-langs-dark.svg" />
+    <img src="https://raw.githubusercontent.com/JoseAroudo/JoseAroudo/main/profile/top-langs.svg" alt="Most used languages" height="165" />
+  </picture>
+</p>
+
+## Contact
+
+The best way to reach me is LinkedIn or email. Happy to talk about data pipelines, ETL and data quality.
