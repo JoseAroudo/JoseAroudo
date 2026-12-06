@@ -1,0 +1,43 @@
+# Genera la animación "snake" a partir del gráfico de contribuciones (Platane/snk)
+# y la publica en la rama "output" del repo de perfil.
+#
+# Copiar a: <usuario>/<usuario>/.github/workflows/snake.yml
+#
+# URLs para el README (reemplaza <usuario>):
+#   https://raw.githubusercontent.com/<usuario>/<usuario>/output/github-contribution-grid-snake.svg
+#   https://raw.githubusercontent.com/<usuario>/<usuario>/output/github-contribution-grid-snake-dark.svg
+
+name: Generar snake de contribuciones
+
+on:
+  schedule:
+    - cron: "43 9 * * *" # todos los días a las 09:43 UTC (04:43 en Colombia)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generar SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
